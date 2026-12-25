@@ -1,0 +1,10 @@
+framework:
+  lam:
+    dec_blocks: 24
+    dropout: 0.0
+    enc_blocks: 24
+    lambda_l1: 0.001
+    latent_dim: 64
+    model_dim: 1024
+    num_heads: 16
+    patch_size: 16

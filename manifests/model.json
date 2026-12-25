@@ -1,0 +1,9 @@
+{
+  "id": "XizoB/LAM",
+  "sha": "2fcc6b6dcabc5d3983dd3ab0d0ce499ebf4da6a4",
+  "files": {
+    "stage1/stage1_ae/0408_robotwin_liberoplus_stage1_latent_64_ae/checkpoints/steps_150000_pytorch_model.pt": "e99f4c715de744b9575913dd6c9791cef0e746238cc25da72109b1d99e5cb42b",
+    "stage1/stage1_ae/0408_robotwin_liberoplus_stage1_latent_64_ae/config.yaml": "6af0f4f02adb6a18ae0a8860fcc635f94907c3712a4a68efdadc28e96629e962",
+    "stage1/stage1_ae/0408_robotwin_liberoplus_stage1_latent_64_ae/dataset_statistics.json": "553c1603b46983126318d467d2d6f1c93876cd531ba8ab3485005fb4b1fe75fe"
+  }
+}

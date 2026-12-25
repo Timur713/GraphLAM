@@ -1,0 +1,3 @@
+[submodule "official/LAM"]
+	path = official/LAM
+	url = https://github.com/XizoB/LAM.git

@@ -1,0 +1,66 @@
+{
+  "bc_1000_val": {
+    "spatial": 0.0,
+    "object": 0.0,
+    "goal": 0.0,
+    "10": 0.0,
+    "mean": 0.0,
+    "successes": 0
+  },
+  "bc_5000_val": {
+    "spatial": 0.18,
+    "object": 0.12,
+    "goal": 0.36,
+    "10": 0.06,
+    "mean": 0.18,
+    "successes": 36
+  },
+  "bc_10000_val": {
+    "spatial": 0.42,
+    "object": 0.44,
+    "goal": 0.36,
+    "10": 0.18,
+    "mean": 0.35,
+    "successes": 70
+  },
+  "bc_20000_val": {
+    "spatial": 0.62,
+    "object": 0.84,
+    "goal": 0.74,
+    "10": 0.28,
+    "mean": 0.62,
+    "successes": 124
+  },
+  "bc_40000_val": {
+    "spatial": 0.64,
+    "object": 0.88,
+    "goal": 0.76,
+    "10": 0.46,
+    "mean": 0.685,
+    "successes": 137
+  },
+  "bc_60000_val": {
+    "spatial": 0.86,
+    "object": 0.86,
+    "goal": 0.7,
+    "10": 0.36,
+    "mean": 0.695,
+    "successes": 139
+  },
+  "bc_80000_val": {
+    "spatial": 0.88,
+    "object": 0.9,
+    "goal": 0.82,
+    "10": 0.4,
+    "mean": 0.75,
+    "successes": 150
+  },
+  "bc_80000_test": {
+    "spatial": 0.794,
+    "object": 0.85,
+    "goal": 0.806,
+    "10": 0.42,
+    "mean": 0.7175,
+    "successes": 1435
+  }
+}

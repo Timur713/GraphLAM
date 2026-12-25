@@ -1,0 +1,23 @@
+LAM — What Matters for Latent Actions in Robot Learning
+
+This repository consolidates the supplied Stage 1/2 and Stage 3 research code.
+It incorporates StarVLA source code and retains the starVLA Python package name.
+
+Upstream project: https://github.com/starVLA/starVLA
+Upstream copyright: StarVLA Team and the contributors identified in source files.
+The supplied upstream license text is preserved in LICENSE.
+Upstream citation metadata is preserved in docs/upstream/CITATION.cff and describes
+StarVLA, not a separate LAM publication.
+
+Source files also contain attribution to incorporated or adapted components,
+including OpenVLA-OFT action heads, GR00T flow-matching components, and OpenAI
+diffusion utilities. Their existing attribution comments are retained.
+
+Project website: https://carldegio.github.io/latent_action.github.io/
+LAM paper: https://arxiv.org/abs/2608.19613
+Model repository: https://huggingface.co/XizoB/LAM
+Dataset: https://huggingface.co/datasets/XizoB/franka_20260617_lerobotv2.1
+
+External model weights, datasets, simulators, and optional third-party repositories
+are hosted separately from this code repository. The repository consolidation
+does not itself establish new benchmark results.

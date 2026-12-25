@@ -1,0 +1,27 @@
+{
+  "url": "https://carldegio.github.io/latent_action.github.io/analysis/",
+  "revision": "013eaaf248b2e0cd6d3ee1b424cf6896b728064d",
+  "group": "Main comparisons",
+  "label": "AE",
+  "source_row": 19,
+  "dataset": "LIBERO",
+  "metrics": {
+    "Linear": 0.050131,
+    "MLP": 0.02811,
+    "SSIM ot vs ot+1": 0.949127,
+    "SSIM ot vs recon": 0.95045,
+    "SSIM ot+1 vs recon": 0.982416,
+    "MSE ot vs ot+1": 115.238262,
+    "MSE ot vs recon": 107.333147,
+    "MSE ot+1 vs recon": 13.306359,
+    "PSNR ot vs ot+1": 29.820589,
+    "PSNR ot vs recon": 30.072367,
+    "PSNR ot+1 vs recon": 37.630558,
+    "Mean SSIM ratio": 1.0336324898732179,
+    "Mean PSNR ratio": 1.2513334251341106,
+    "Mean MSE ratio": 0.12397250403922286,
+    "Mean SSIM Gain": 0.6543549623572413,
+    "Mean PSNR Gain": 0.11128575872487734,
+    "Mean MSE Gain": 0.8845317625494907
+  }
+}

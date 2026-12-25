@@ -1,0 +1,9 @@
+f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70  data/dinov2-base/config.json
+d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841  data/dinov2-base/model.safetensors
+14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828  data/dinov2-base/preprocessor_config.json
+953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41  data/all-MiniLM-L6-v2/config.json
+53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db  data/all-MiniLM-L6-v2/model.safetensors
+be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037  data/all-MiniLM-L6-v2/tokenizer.json
+acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b  data/all-MiniLM-L6-v2/tokenizer_config.json
+303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3  data/all-MiniLM-L6-v2/special_tokens_map.json
+07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3  data/all-MiniLM-L6-v2/vocab.txt
